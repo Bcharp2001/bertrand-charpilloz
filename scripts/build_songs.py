@@ -52,7 +52,7 @@ SONGS = [
         "slug": "mon-altesse-ego",
         "title": "Mon Altesse Ego",
         "num": "04",
-        "lead": "« Mon Altesse Ego » est un inventaire amoureux, espiègle et sensuel, écrit en hommage à la pianiste Marie-Françoise Coelho. Elle a donné son nom au récital.",
+        "lead": "« Mon Altesse Ego » est un inventaire amoureux, espiègle et sensuel. C'est cette chanson qui a donné son nom au récital.",
         "story": [
             "La chanson est une longue liste de petits noms : « Ma toison d'or », « Mon sucre d'orge », « Ma citadelle », « Mon chiffre zéro zéro sept ». Le refrain la ramène à une envie simple : « De t'avoir sous ma couette, un bout de vie… ce serait chouette. »",
             "C'est un festival de jeux de mots dans l'esprit de Gainsbourg : « Ma pièce d'Éros » détourne la pièce d'euro, « Mon histoire d'O » et « Mon Altesse Ego » jouent sur les sons.",
@@ -182,7 +182,7 @@ def page(song):
 <meta property="og:url" content="{url}">
 <meta property="og:title" content="{e(title)} — Bertrand Charpilloz">
 <meta property="og:description" content="{e(desc)}">
-<meta property="og:image" content="{SITE}/img/bertrand-charpilloz-og.jpg">
+<meta property="og:image" content="{SITE}/img/bertrand-charpilloz-recital-og.jpg">
 <meta property="og:audio" content="{SITE}{audio_pv}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -210,7 +210,7 @@ def page(song):
     <div class="player"><p>Maquette arrangée</p><audio controls preload="none" src="{audio_arr}" aria-label="Écouter {e(title)}, maquette arrangée — Bertrand Charpilloz"></audio></div>
     <div class="player"><p>Maquette piano-voix</p><audio controls preload="none" src="{audio_pv}" aria-label="Écouter {e(title)}, maquette piano-voix — Bertrand Charpilloz"></audio></div>
   </div>
-  <p class="note">Maquettes d'arrangement, avant l'enregistrement studio du duo avec Marie-Françoise Coelho.</p>
+  <p class="note">Maquettes d'arrangement, avant l'enregistrement studio.</p>
 
   <section>
     <h2>L'histoire de la chanson</h2>
