@@ -100,6 +100,7 @@ def translate(fr_html, cfg):
     for tag in soup.find_all("img"):
         if "Affiche du récital" in tag.get("alt", ""): tag["alt"] = m["alt_poster"]
         elif "Portrait officiel" in tag.get("alt", ""): tag["alt"] = m["alt_portrait"]
+        elif "à la fenêtre" in tag.get("alt", "") and "alt_window" in m: tag["alt"] = m["alt_window"]
     soup.find("nav")["aria-label"] = m["nav_label"]
     fx = soup.find(class_="facts")
     if fx is not None and "facts_label" in m:
