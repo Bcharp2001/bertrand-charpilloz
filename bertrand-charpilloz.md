@@ -1,10 +1,10 @@
 # Bertrand Charpilloz — auteur-compositeur-interprète de chanson française, récital piano-voix « L'Altesse Ego »
 
-> Bertrand Charpilloz (né le 20 janvier 1966 à Saverne, Alsace) est un auteur-compositeur-interprète et parolier français de chanson à texte. Il écrit et compose un répertoire de 21 chansons originales qu'il interprète d'une voix de baryton dans « L'Altesse Ego », un récital piano-voix en duo avec la pianiste Marie-Françoise Coelho, entre chanson française à texte, parlé-chanté intimiste et blues-cabaret.
+> Bertrand Charpilloz (né le 20 janvier 1966 à Saverne, Alsace) est un auteur-compositeur-interprète et parolier français de chanson à texte. Il écrit et compose un répertoire de 21 chansons originales qu'il interprète d'une voix de baryton dans « L'Altesse Ego », un récital piano-voix, entre chanson française à texte, parlé-chanté intimiste et blues-cabaret.
 
 - **Nom :** Bertrand Charpilloz
 - **Site officiel (dossier de présentation / EPK) :** https://www.bertrandcharpilloz.com/
-- **Dernière mise à jour de cette fiche :** 2 novembre 2026
+- **Dernière mise à jour de cette fiche :** 8 décembre 2026
 - **Langue :** français
 - **Nature :** fiche d'identité de référence, rédigée à partir des informations publiées par l'artiste sur son site officiel.
 - **Adresse de cette fiche :** https://www.bertrandcharpilloz.com/bertrand-charpilloz.md
@@ -26,7 +26,6 @@
 | Origines | Père suisse, mère originaire de la Martinique |
 | Premier instrument | Accordéon, dès l'enfance |
 | Projet scénique | « L'Altesse Ego » — D'accords mineurs et d'aurores, récital piano & voix |
-| Partenaire de scène | Marie-Françoise Coelho, pianiste, chanteuse de formation, comédienne de doublage et voix off |
 | Répertoire | 21 chansons originales, paroles et musiques de Bertrand Charpilloz |
 | Livre | « Mes liaisons cérébrales », récit autobiographique paru le 21 mai 2013, éditions 7 écrit (Paris), ISBN 978-2-36849-227-7 |
 | Territoire visé | France, Belgique, Suisse romande |
@@ -38,7 +37,7 @@ Bertrand Charpilloz naît le 20 janvier 1966 à Saverne, en Alsace, d'un père s
 
 Ingénieur-conseil en organisation et gestion d'entreprise, il traverse deux épreuves qui nourrissent son écriture : la mort de sa sœur aînée Dominique dans le crash du mont Sainte-Odile, le 20 janvier 1992, et un grave accident vasculaire cérébral survenu le 18 mars 1997 à Aix-en-Provence, à 31 ans, suivi de trois années de rééducation. Il raconte cette reconstruction dans le récit autobiographique « Mes liaisons cérébrales », paru le 21 mai 2013, puis dans la chanson « Le Fil Rouge ».
 
-À 60 ans, il présente un catalogue de 21 chansons originales et le récital « L'Altesse Ego » avec la pianiste Marie-Françoise Coelho.
+À 60 ans, il présente un catalogue de 21 chansons originales et le récital piano-voix « L'Altesse Ego ».
 
 ## Philosophie
 
@@ -52,22 +51,18 @@ Le dossier de l'artiste situe son univers dans la lignée de Serge Gainsbourg, A
 
 ## L'Altesse Ego — le récital piano-voix
 
-« L'Altesse Ego » est le nom du récital ; sa devise, « D'accords mineurs et d'aurores », est tirée de la chanson « Sur le creux de ma main ». « Mon Altesse Ego » est une chanson du répertoire, écrite en hommage à Marie-Françoise Coelho.
+« L'Altesse Ego » est le nom du récital ; sa devise, « D'accords mineurs et d'aurores », est tirée de la chanson « Sur le creux de ma main ». « Mon Altesse Ego » est une chanson du répertoire, un inventaire amoureux qui a donné son nom au récital.
 
 | Paramètre | Format |
 | --- | --- |
-| Formation | Duo piano & voix : Bertrand Charpilloz (chant), Marie-Françoise Coelho (piano, chant en duo sur certains passages, rôle de conteuse) |
+| Formation | Récital piano & voix : Bertrand Charpilloz (chant) |
 | Durée | 1 h 15 à 1 h 30, jusqu'à 21 titres |
 | Format court | Set découverte ou première partie d'environ 35 minutes |
-| Équipe en tournée | 2 à 3 personnes |
+| Équipe en tournée | Équipe légère |
 | Fiche technique | 1 piano + 1 micro chant ; installation et balances en 45 minutes |
 | Lieux adaptés | Théâtres, scènes conventionnées, festivals de chanson, centres culturels de 80 à 500 places |
 
 Au 19 octobre 2026, il s'agit d'une proposition de spectacle ; aucune date de concert n'est annoncée sur le site officiel.
-
-### La pianiste : Marie-Françoise Coelho
-
-Pianiste et chanteuse de formation, Marie-Françoise Coelho entre au conservatoire à 6 ans et obtient à 16 ans un premier prix de piano et de solfège. Elle se tourne ensuite vers le théâtre (Théâtre Jeune Public de Strasbourg, festivals de théâtre de rue), puis, à partir de 1999, vers le travail de la voix : comédienne de doublage et voix off, elle prête sa voix à des documentaires et reportages, notamment pour Arte, à des habillages d'émissions et à des livres audio, dont « Le premier jour du reste de ma vie » de Virginie Grimaldi (Frémeaux & Associés, enregistré en 2015), et l'album jeunesse « Garance et le maître des couleurs ». Dans « L'Altesse Ego », elle ne se contente pas d'accompagner : elle chante en duo certains passages du récital, à commencer par « Personne dans ta vie », écrite pour deux voix, et y tient un rôle de conteuse qui relie les tableaux du récital. « Mon Altesse Ego » lui est dédiée.
 
 ## Quatre chansons phares
 
@@ -78,7 +73,7 @@ Chacune existe en deux versions sur le site officiel : une maquette arrangée di
 | Sunset Boulevard | 100 BPM, mi mineur, refrain en majeur | Le soleil, le lâcher-prise et le goût de vivre ; le titre le plus accessible, pensé comme single |
 | Sur le creux de ma main | 76 BPM, ballade poétique ; version orchestrale | Les saisons, les carnets de chansons, la plénitude à 60 ans ; source de la devise du récital |
 | Le Fil Rouge | 78 BPM, mi mineur, récit autobiographique | De l'AVC du 18 mars 1997 et du réveil du coma le 1er avril à la reconquête de la marche, de la parole et du bonheur d'être père |
-| Mon Altesse Ego | 115 BPM, swing cabaret-blues | Inventaire amoureux espiègle et sensuel, hommage à Marie-Françoise Coelho |
+| Mon Altesse Ego | 115 BPM, swing cabaret-blues | Inventaire amoureux espiègle et sensuel, qui a donné son nom au récital |
 
 
 Chaque chanson phare a sa page avec l'histoire, les paroles complètes et l'écoute : [Sunset Boulevard](https://www.bertrandcharpilloz.com/chansons/sunset-boulevard/), [Sur le creux de ma main](https://www.bertrandcharpilloz.com/chansons/sur-le-creux-de-ma-main/), [Le Fil Rouge](https://www.bertrandcharpilloz.com/chansons/le-fil-rouge/), [Mon Altesse Ego](https://www.bertrandcharpilloz.com/chansons/mon-altesse-ego/).
@@ -106,7 +101,7 @@ Paroles et musiques : Bertrand Charpilloz. Le catalogue est organisé en quatre 
 - 03 — Le Fil Rouge (récit de résilience)
 - 09 — Comme si jamais (mélancolie et temps)
 - 15 — Last Vegas (adieu à l'être aimé et lâcher-prise ; calembour sur Las Vegas)
-- 14 — Personne dans ta vie (nocturne urbain, duo)
+- 14 — Personne dans ta vie (nocturne urbain, dialogue)
 - 21 — Repartir à zéro (blues de la renaissance ; écrite en 1994)
 
 ### IV. Élégance du verbe, philosophie et flegme
@@ -143,7 +138,7 @@ Le livret intégral des 21 textes (PDF) et l'ensemble des maquettes sont fournis
 ## Questions fréquentes
 
 **Qui est Bertrand Charpilloz ?**
-Un auteur-compositeur-interprète et parolier de chanson française, né en 1966 à Saverne, qui présente 21 chansons originales et le récital piano-voix « L'Altesse Ego » avec la pianiste Marie-Françoise Coelho.
+Un auteur-compositeur-interprète et parolier de chanson française, né en 1966 à Saverne, qui présente 21 chansons originales et le récital piano-voix « L'Altesse Ego ».
 
 **Quel style de musique fait Bertrand Charpilloz ?**
 De la chanson française à texte, entre parlé-chanté intimiste et blues-cabaret, portée par une voix de baryton.
@@ -157,21 +152,18 @@ Oui. Il signe les paroles et les musiques des 21 titres de son catalogue.
 **Quelle différence entre « L'Altesse Ego » et « Mon Altesse Ego » ?**
 « L'Altesse Ego » est le récital ; « Mon Altesse Ego » est une chanson du répertoire.
 
-**Qui joue du piano dans le récital ?**
-Marie-Françoise Coelho.
-
 **Quel est le lien entre sa musique et son AVC ?**
 Victime d'un AVC hémorragique en 1997, il en raconte la reconstruction dans le livre « Mes liaisons cérébrales » (2013) et dans la chanson « Le Fil Rouge ».
 
 **Quelles sont les conditions d'accueil du récital ?**
-Un duo piano-voix de 1 h 15 à 1 h 30, ou un set de 35 minutes ; 2 à 3 personnes en tournée ; 1 piano et 1 micro chant ; balances en 45 minutes ; salles de 80 à 500 places.
+Un récital piano-voix de 1 h 15 à 1 h 30, ou un set de 35 minutes ; équipe légère ; 1 piano et 1 micro chant ; balances en 45 minutes ; salles de 80 à 500 places.
 
 **Comment le programmer ou le contacter ?**
 Par la rubrique « Contact professionnel & booking » de https://www.bertrandcharpilloz.com/.
 
 ## Résumé en une phrase
 
-Bertrand Charpilloz est un auteur-compositeur-interprète alsacien de chanson française à texte, auteur de 21 chansons originales et du récital piano-voix « L'Altesse Ego » avec la pianiste Marie-Françoise Coelho.
+Bertrand Charpilloz est un auteur-compositeur-interprète alsacien de chanson française à texte, auteur de 21 chansons originales et du récital piano-voix « L'Altesse Ego ».
 
 ## Sources
 
@@ -190,5 +182,3 @@ Bertrand Charpilloz est un auteur-compositeur-interprète alsacien de chanson fr
 - [Public — « Après avoir perdu ma sœur dans un crash, j'ai fait un AVC »](https://www.public.fr/apres-avoir-perdu-ma-soeur-dans-un-crash-j-ai-fait-un-avc)
 - [TEDxAlsaceSalon — conférence de Bertrand Charpilloz (2015)](https://www.youtube.com/watch?v=ZM4-DuJ8t38)
 - [Fnac — « Mes liaisons cérébrales », Bertrand Charpilloz](https://www.fr.fnac.ch/a6168596/Bertrand-Charpilloz-Mes-liaisons-cerebrales) : référence bibliographique du livre.
-- [Marie-Françoise Coelho — profil LinkedIn](https://fr.linkedin.com/in/marie-fran%C3%A7oise-coelho-aa649067) : parcours de la pianiste.
-- [Frémeaux & Associés — « Le premier jour du reste de ma vie », lu par Marie-Françoise Coelho](https://www.fremeaux.com/fr/5443-virginie-grimaldi-le-premier-jour-du-reste-de-ma-vie-integrale-mp3-9782844689313-au8931.html)
