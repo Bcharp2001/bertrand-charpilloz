@@ -30,7 +30,7 @@
 <meta property="og:image" content="https://www.bertrandcharpilloz.com/img/bertrand-charpilloz-recital-og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="ベルトラン・シャルピロズ — リサイタル『L'Altesse Ego』のポスター">
+<meta property="og:image:alt" content="ベルトラン・シャルピロズ — リサイタル『L'Altesse Ego』のポスターとビジュアル">
 <meta property="profile:first_name" content="Bertrand">
 <meta property="profile:last_name" content="Charpilloz">
 <meta name="twitter:card" content="summary_large_image">
@@ -945,6 +945,13 @@ footer{background:#050504;border-top:1px solid var(--border);padding:70px 8%;tex
 .facts strong{font-weight:400;font-size:0.9rem;color:var(--ivory);line-height:1.4;display:block}
 .facts a{color:var(--ivory);overflow-wrap:anywhere}
 
+/* BANDEAU IMAGE */
+.band{position:relative;margin:0 auto;max-width:1300px;width:100%;padding:0 8%}
+.band img{display:block;width:100%;height:auto;aspect-ratio:1376/768;object-fit:cover;border:1px solid var(--border)}
+.band figcaption{position:absolute;left:calc(8% + 2.2rem);bottom:2rem;max-width:46%;text-shadow:0 2px 12px rgba(0,0,0,.85)}
+.band-quote{display:block;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(1.2rem,2.4vw,2rem);color:var(--ivory);line-height:1.3}
+.band-src{display:block;margin-top:0.6rem;font-size:0.72rem;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}
+
 /* PRESSE */
 .press-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
 .press-card{display:block;background:var(--card);border:1px solid var(--border);border-top:2px solid var(--gold);border-radius:4px;padding:1.6rem;text-decoration:none;color:var(--ivory);transition:border-color 0.2s,transform 0.2s}
@@ -974,6 +981,7 @@ footer{background:#050504;border-top:1px solid var(--border);padding:70px 8%;tex
 }
 
 @media (max-width: 640px) {
+    .band figcaption{position:static;max-width:none;margin-top:1rem;text-shadow:none}
     /* Navigation empilée, centrée et compacte */
     nav{flex-direction:column;padding:0.75rem 4%;gap:0.5rem}
     .nav-logo{font-size:1.1rem;letter-spacing:2px;text-align:center}
@@ -1074,6 +1082,10 @@ footer{background:#050504;border-top:1px solid var(--border);padding:70px 8%;tex
 <div><span>活動地域</span><strong>フランス、スイス、ベルギー、フランス語圏</strong></div>
 <div><span>連絡先</span><strong><a href="mailto:contact@bertrandcharpilloz.com">contact@<wbr/>bertrandcharpilloz.com</a></strong></div>
 </section>
+<figure class="band">
+<img alt="雨の夜、窓辺に立つベルトラン・シャルピロズ — ピアノと歌のリサイタル『L'Altesse Ego』" decoding="async" height="768" loading="lazy" sizes="100vw" src="/img/bertrand-charpilloz-recital-piano-voix-fenetre-1376.webp" srcset="/img/bertrand-charpilloz-recital-piano-voix-fenetre-688.webp 688w, /img/bertrand-charpilloz-recital-piano-voix-fenetre-1376.webp 1376w" width="1376"/>
+<figcaption><span class="band-quote">« J'ai vécu d'accords mineurs et d'aurores. »</span><span class="band-src">Sur le creux de ma main</span></figcaption>
+</figure>
 <div class="divider"></div>
 <section id="ecoute">
 <div class="section-header">
